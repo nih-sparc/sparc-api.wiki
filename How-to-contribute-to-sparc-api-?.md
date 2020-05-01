@@ -1,3 +1,6 @@
+### Where do I see the issues being worked on?
+SPARC api uses Wrike for the project management. In order to contribute, a developer should reach out to the SPARC team by clicking on "Contact us" at https://sparc.science/
+
 ### What kind of git workflow(s) do we expect developers to follow?
 [Git Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
 
