@@ -39,8 +39,7 @@ Tests can be written in python.
 
 A developer can use the following steps and commands to ensure quality and working code.
 1. Run locally and ensure the feature works as intended
-2. Lint via `yarn lint`
-3. Run unit tests via `pytest`
+2. Run unit tests via `pytest`
 
 ### Should a PR be created at the start of a tranche of work or the end?
 - A feature branch is typically created at the beginning of the work, and a PR is created at the end when ready to be reviewed and merged.
