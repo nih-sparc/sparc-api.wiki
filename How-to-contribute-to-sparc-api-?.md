@@ -10,7 +10,7 @@ If you're unsure who to ask for a review, pick at least two people from the cont
 If you cannot select a reviewer, you probably need to be added to the nih-sparc organization in github. To do so, you can contact jeremy@blackfynn.com
 
 ### What are the criteria for a PR to be accepted?
-- Pass CI, which is setup to run the tests via `pytest`
+- Pass CI, which is setup to run the tests via `nosetests`
 - Approved by one or more contributors
 
 ### Questions that each PR should be able to answer include but are not limited to:
@@ -39,8 +39,8 @@ Tests can be written in python.
 
 A developer can use the following steps and commands to ensure quality and working code.
 1. Run locally and ensure the feature works as intended
-2. Run black and isort tools to clean your code
-3. Run unit tests via `pytest`
+2. Run `black .` and `isort` tools to clean your code
+3. Run unit tests via `nosetest`
 
 ### Should a PR be created at the start of a tranche of work or the end?
 - A feature branch is typically created at the beginning of the work, and a PR is created at the end when ready to be reviewed and merged.
