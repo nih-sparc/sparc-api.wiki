@@ -6,11 +6,14 @@ SPARC api uses Wrike for the project management. In order to contribute, a devel
 
 ### Who will review Pull Requests (PR)?
 PRs are reviewed by peers. At least one reviewer approval is necessary for a PR to be merged.
+If you're unsure who to ask for a review, pick at least two people from the contributors list that have contributed recently: https://github.com/nih-sparc/sparc-api/graphs/contributors 
+If you cannot select a reviewer, you probably need to be added to the nih-sparc organization in github. To do so, you can contact jeremy@blackfynn.com
 
 ### What are the criteria for a PR to be accepted?
 - Pass CI, which is setup to run the tests via `pytest`
 - Approved by one or more contributors
-Questions that each PR should be able to answer include but are not limited to:
+
+### Questions that each PR should be able to answer include but are not limited to:
 - Does this code meet the existing project's coding style and/or standards?
 - Does the project have the necessary unit and/or integration tests written?
 - Is there documentation capturing how to regression test this feature?
@@ -32,7 +35,12 @@ coming soon
 Code is automatically deployed to staging when merged to `master` on Heroku. Staging also shows draft content in Contentful.
 
 ### How should a developer test their code prior to submitting a PR?
-TBD
+Tests can be written in python.
+
+A developer can use the following steps and commands to ensure quality and working code.
+1. Run locally and ensure the feature works as intended
+2. Lint via `yarn lint`
+3. Run unit tests via `pytest`
 
 ### Should a PR be created at the start of a tranche of work or the end?
 - A feature branch is typically created at the beginning of the work, and a PR is created at the end when ready to be reviewed and merged.
