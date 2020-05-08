@@ -29,7 +29,7 @@ The tests should at a minimum ensure that the acceptance criteria are met and de
 We follow Pep8 style guide https://www.python.org/dev/peps/pep-0008/
 
 ### How do we check coverage of tests?
-- [Heroku](https://dashboard.heroku.com/pipelines/a96bf9c8-d231-4eaa-9524-b3a04bd3d6bc/tests/35)
+- [Heroku](https://dashboard.heroku.com/pipelines/240e974c-d645-4a2a-a5b9-8324b40f205b/tests/)
 
 ### How is staging managed?
 Code is automatically deployed to staging when merged to `master` on Heroku. Staging also shows draft content in Contentful.
