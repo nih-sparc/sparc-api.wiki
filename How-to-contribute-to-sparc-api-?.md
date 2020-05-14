@@ -40,7 +40,7 @@ Tests can be written in python.
 A developer can use the following steps and commands to ensure quality and working code.
 1. Run locally and ensure the feature works as intended
 2. Run `black .` and `isort` tools to clean your code
-3. Run unit tests via `nosetest`
+3. Run unit tests via `nosetests`
 
 ### Should a PR be created at the start of a tranche of work or the end?
 - A feature branch is typically created at the beginning of the work, and a PR is created at the end when ready to be reviewed and merged.
