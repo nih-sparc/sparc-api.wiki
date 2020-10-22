@@ -47,3 +47,6 @@ A developer can use the following steps and commands to ensure quality and worki
 
 ### How should github issues be used vs Wrike tickets (especially given the closed Wrike tickets vs the openness of the code itself)
 We currently do not use github ticket system. If feedback is provided through github, we will create a ticket in wrike and maintain open communication on the github ticket. 
+
+### Useful links
+The API documentation for Blackfynn Discover: https://developer.blackfynn.io/api/index.html?urls.primaryName=Discover%20Service
