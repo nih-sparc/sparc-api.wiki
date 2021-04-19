@@ -49,4 +49,4 @@ A developer can use the following steps and commands to ensure quality and worki
 We currently do not use github ticket system. If feedback is provided through github, we will create a ticket in wrike and maintain open communication on the github ticket. 
 
 ### Useful links
-The API documentation for Blackfynn Discover: https://developer.blackfynn.io/api/index.html?urls.primaryName=Discover%20Service
+The API documentation for Pennsieve Discover: https://docs.pennsieve.io/reference
